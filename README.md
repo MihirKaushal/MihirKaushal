@@ -36,7 +36,7 @@ The scanner uses an SSDLite detector and fine-tuned ResNet18 classifier, deploye
 <details open>
 <summary><h3>Surg+F · Award-winning surgical video study tool</h3></summary>
 
-[Devpost](https://devpost.com/software/surg-f) · [Source code](https://github.com/shlokrj/surg-f)
+[Databricks Gallery](https://students.dbx.community/gallery/surg-f) ·[Devpost](https://devpost.com/software/surg-f) · [Source code](https://github.com/shlokrj/surg-f)
 
 Built with a **four-person team** at MadHacks 2026, where Surg+F won the **Databricks Prize Track**. The app lets medical students search surgical video in plain language, jump to relevant moments, review annotated steps, and practice on an interactive 3D model.
 
